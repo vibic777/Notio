@@ -1,0 +1,12 @@
+settings_history	Cronologia delle modifiche
+settings_history_hint	Quanti degli ultimi stati di una nota questo dispositivo conserva, per tornare a una modifica anche dopo aver chiuso la nota; i più vecchi vengono dimenticati. 0 disattiva la cronologia. Puoi anche scrivere un numero tuo da 0 a 999 e premere Salva; un’opzione scrive il suo numero nel campo, che mostra sempre il numero salvato. La freccia Annulla di una nota aperta funziona indipendentemente da questo.
+note_history_button	Cronologia
+note_history_title	Cronologia delle modifiche
+note_history_empty	Non c’è ancora nulla. Notio conserva lo stato di una nota ogni volta che cambia il suo testo o il suo elenco.
+note_history_kept	Conserva le %1$d modifiche più recenti
+note_history_off	Cronologia disattivata — gli stati già conservati restano, nulla di nuovo viene memorizzato
+note_history_restore	Ripristina
+note_history_restore_title	Ripristinare questo stato?
+note_history_restore_body	La nota torna com’era in quel momento. Quello che è ora resta nella cronologia, quindi puoi tornare indietro.
+help_history_title	Cronologia delle modifiche
+help_history_body	Una nota conserva gli stati in cui si trovavano il suo testo e la sua struttura prima delle ultime modifiche. Nella colonna di icone a destra del suo editor, una nota di questo tipo ha il pulsante Cronologia con il suo orologio: gli stati sono elencati dal più recente al più vecchio, ognuno con il suo momento e un’anteprima del testo. Ripristina rende la nota com’era in quel momento, e anche lo stato precedente al ripristino viene conservato, quindi si può tornare indietro anche da un ripristino. Quanti stati conservare si imposta in Impostazioni → Note ed esportazione → Cronologia delle modifiche (7 predefiniti, con i gradini o scrivendo un numero da 0 — spenta — a 999 e premendo Salva); la freccia Annulla di una nota aperta funziona indipendentemente da questo. Una nota budget ha invece il proprio Registro delle modifiche con lo stesso percorso di ritorno: la sua icona sopra le righe resta e nel menu ⋮ ora compare accanto a Esporta la nota…, mentre disegni, progetti, foto, video e registrazioni conservano i loro file, quindi non hanno una cronologia di testo.

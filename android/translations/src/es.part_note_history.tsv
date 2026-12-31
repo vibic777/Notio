@@ -1,0 +1,12 @@
+settings_history	Historial de ediciones
+settings_history_hint	Cuántos de los últimos estados de una nota guarda este dispositivo, para poder volver a una edición incluso después de cerrar la nota; los más antiguos se olvidan. 0 desactiva el historial. También puede escribir su propio número de 0 a 999 y pulsar Guardar; un paso escribe su número en el campo, que siempre muestra el número guardado. La flecha Deshacer de una nota abierta funciona con independencia de esto.
+note_history_button	Historial
+note_history_title	Historial de ediciones
+note_history_empty	Aún no hay nada. Notio guarda el estado de una nota cada vez que cambian su texto o su lista.
+note_history_kept	Guarda las %1$d últimas ediciones
+note_history_off	Historial desactivado — los estados ya guardados se mantienen, no se recuerda nada nuevo
+note_history_restore	Restaurar
+note_history_restore_title	¿Restaurar este estado?
+note_history_restore_body	La nota vuelve a ser lo que era en ese momento. Lo que es ahora queda en el historial, así que podrá volver.
+help_history_title	Historial de ediciones
+help_history_body	Una nota guarda los estados en que estaban su texto y su estructura antes de sus últimas ediciones. En la columna de iconos a la derecha de su editor, una nota así tiene el botón Historial con su reloj: los estados aparecen del más reciente al más antiguo, cada uno con su momento y una vista previa del texto. Restaurar convierte la nota en lo que era en ese momento, y el estado anterior a la restauración también se guarda, así que se puede volver incluso desde una vuelta. Cuántos estados se guardan se ajusta en Ajustes → Notas y exportación → Historial de ediciones (7 por defecto; con los pasos o escribiendo un número de 0 —apagado— a 999 y pulsando Guardar); la flecha Deshacer de una nota abierta funciona con independencia de esto. Una nota de presupuesto tiene en su lugar su propio Registro de cambios con el mismo camino de vuelta: su icono sobre las filas sigue ahí, y en el menú «⋮» aparece ahora junto a Exportar nota…; los dibujos, planos, fotos, vídeos y grabaciones conservan sus archivos, así que no tienen historial de texto.
